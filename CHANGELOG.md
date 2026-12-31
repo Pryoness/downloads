@@ -1,5 +1,11 @@
 # Editions
 
+## Downloads · Edition 5
+
+Updated features
+
+- **Transfer overview** — Sorts completed videos with subtitles and artwork and lets people set or remove a download speed limit.
+
 ## Downloads · Edition 4
 
 Updated features

@@ -2,7 +2,7 @@
 
 A dashboard for managing downloads and checking their progress.
 
-## Edition 4
+## Edition 5
 
 Transfer overview
 
@@ -10,4 +10,4 @@ Transfer overview
 
 ### Transfer overview
 
-Accepts saved files and direct transfers, then sorts completed videos with matching subtitles and artwork.
+Sorts completed videos with subtitles and artwork and lets people set or remove a download speed limit.
