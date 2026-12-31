@@ -1,5 +1,5 @@
 # Transfer overview
 
-Sorts completed videos with subtitles and artwork and lets people set or remove a download speed limit.
+Adds a choice of connection profiles and optional incoming transfers while keeping the library and download queue intact.
 
-Last updated in edition 5.
+Last updated in edition 6.
