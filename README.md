@@ -2,7 +2,7 @@
 
 A dashboard for managing downloads and checking their progress.
 
-## Edition 3
+## Edition 4
 
 Transfer overview
 
@@ -10,4 +10,4 @@ Transfer overview
 
 ### Transfer overview
 
-Shows transfer progress and speed limits while keeping transfers paused without a private connection.
+Accepts saved files and direct transfers, then sorts completed videos with matching subtitles and artwork.
