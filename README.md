@@ -2,7 +2,7 @@
 
 A dashboard for managing downloads and checking their progress.
 
-## Edition 7
+## Edition 8
 
 Transfer overview
 

@@ -1,5 +1,11 @@
 # Editions
 
+## Downloads · Edition 8
+
+Updated features
+
+- **Transfer overview** — Adds a choice of connection profiles and optional incoming transfers while keeping the library and download queue intact.
+
 ## Downloads · Edition 7
 
 Updated features
